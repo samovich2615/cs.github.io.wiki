@@ -1,1 +1,1 @@
-- Computer science
+- [Algorithms and data structures](/docs/algorithms-and-data-structures.md)
